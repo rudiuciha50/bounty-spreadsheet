@@ -1,0 +1,1 @@
+Build a tiny spreadsheet: evaluate every formula cell of each workbook under make.fun published formula subset (SPEC.md), writing values.txt for every instance, deterministically, in one run under 60s.
