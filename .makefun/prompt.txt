@@ -1,1 +1,0 @@
-Evaluate every formula cell of each workbook under SPEC.md and write values.txt per instance.
